@@ -4,9 +4,9 @@ Minimal licensing service with a Go backend and Next.js frontend.
 Backend provides REST API endpoints for authentication and license management (generate / verify / list / download / CRUD).  
 Frontend contains a simple admin UI for license operations.
 
-## 📦 Contents
+## Contents
 
-### **Backend** — Go API & Migrations  
+### **Backend** - Go API & Migrations  
 Located in `backend/`
 
 - **Auth handler:** `auth.Login`  
@@ -23,7 +23,7 @@ Located in `backend/`
 - **Migrations:**  
   → `backend/migrations/0001_init.up.sql`
 
-### **Frontend** — Next.js Admin UI  
+### **Frontend** - Next.js Admin UI  
 Located in `frontend/`
 
 - **Auth flow:** `login` → stores token in `localStorage`  
@@ -46,7 +46,7 @@ Located in `docker/`
 
 ---
 
-## 🚀 Prerequisites
+## Prerequisites
 
 - **Docker & docker-compose** (recommended)
 - **Node.js 18+**
@@ -55,7 +55,7 @@ Located in `docker/`
 
 ---
 
-## ⚡ Quick Start (Docker recommended)
+## Quick Start (Docker recommended)
 
 From repository root:
 
@@ -74,7 +74,7 @@ docker compose -f docker/composes/docker-compose.local.yaml up --build
 
 ---
 
-## 🧪 Running Locally (without Docker)
+## Running Locally (without Docker)
 
 ### **Backend**
 
@@ -110,7 +110,7 @@ npm run dev
 
 ---
 
-## 🔌 API Overview
+## API Overview
 
 ### **Auth**
 
@@ -132,7 +132,7 @@ npm run dev
 
 ---
 
-## 📝 Project Notes
+## Project Notes
 
 * JWT auth via `middleware.JWTMiddleware`
 * License format: **JSON → RSA-signed → base64**
@@ -141,7 +141,7 @@ npm run dev
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Create a branch
 2. Run & test locally
